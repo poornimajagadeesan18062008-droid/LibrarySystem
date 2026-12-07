@@ -81,12 +81,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
-
-
-
 <img width="1061" height="794" alt="image" src="https://github.com/user-attachments/assets/732486a8-110b-4ce0-9b50-064c4c4802e1" />
-
-
 
 # ACTIVITY DIAGRAM:
 
@@ -103,14 +98,11 @@ Describe the steps performed in a UML use case.
 
 <img width="1069" height="864" alt="Screenshot 2026-08-19 082523" src="https://github.com/user-attachments/assets/668e7dc6-b562-4502-a0ff-6a8fa67ea848" />
 
-
-
 # SEQUENCE DIAGRAM
 
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
-
 
 # BENEFITS OF SEQUENCE DIAGRAM
 
@@ -125,23 +117,9 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 <img width="1089" height="862" alt="Screenshot 2026-08-19 082607" src="https://github.com/user-attachments/assets/c0dafe8d-1259-47b5-b4f8-7a511d922857" />
 
-
-
-
-
 # RESULT
-
 Thus the project to develop Library Management System was developed using Star UML Software is done successfully.
 
 
-# BENEFITS OF SEQUENCE DIAGRAM
-
-Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
-
-Represent the details of UML use cases.
-
-Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
-
-Plan and understand the detailed functionality of an existing or future scenario.
 
 <img width="1089" height="862" alt="Screenshot 2026-08-19 082607" src="https://github.com/user-attachments/assets/c0dafe8d-1259-47b5-b4f8-7a511d922857" />
