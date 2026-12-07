@@ -133,4 +133,4 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 Thus the project to develop Library Management System was developed using Star UML Software is done successfully.
 
-
+<img width="1089" height="862" alt="Screenshot 2026-08-19 082607" src="https://github.com/user-attachments/assets/c0dafe8d-1259-47b5-b4f8-7a511d922857" />
