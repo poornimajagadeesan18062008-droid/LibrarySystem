@@ -133,4 +133,15 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 Thus the project to develop Library Management System was developed using Star UML Software is done successfully.
 
+
+# BENEFITS OF SEQUENCE DIAGRAM
+
+Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
+
+Represent the details of UML use cases.
+
+Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
+
+Plan and understand the detailed functionality of an existing or future scenario.
+
 <img width="1089" height="862" alt="Screenshot 2026-08-19 082607" src="https://github.com/user-attachments/assets/c0dafe8d-1259-47b5-b4f8-7a511d922857" />
